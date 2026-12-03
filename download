@@ -1,0 +1,17 @@
+# Compilados y binarios (C++)
+*.exe
+*.o
+*.obj
+*.out
+a.out
+*.a
+*.so
+*.dll
+build/
+bin/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
