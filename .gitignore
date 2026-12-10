@@ -1,0 +1,42 @@
+# Binarios y objetos compilados
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Archivos de compilacion
+build/
+bin/
+obj/
+*.dSYM/
+*.ilk
+*.pdb
+
+# Archivos temporales y de editor
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Salidas de prueba y registros
+*.log
+salida_*.txt
+
+# Entornos y credenciales
+.env
+.env.*
+*.pem
